@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Selected work: tiny-chess">
+<rect width="1280" height="300" fill="#F2F4EF"/><rect x="0.5" y="0.5" width="1279" height="299" fill="none" stroke="#C9CFC6" stroke-width="1"/>
+<text x="64" y="56" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#4E7A00">04.3</text><text x="120" y="56" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#5C665F">/ MINIMAL ENGINEERING</text>
+<text x="64" y="98" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" fill="#101613">tiny-chess</text>
+<line x1="64" y1="118" x2="240" y2="118" stroke="#6E9B00" stroke-width="2"/>
+<text x="64" y="150" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="#101613">A CHESS ENGINE IN 4,096 BYTES</text>
+<text x="64" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#5C665F">PYTHON · 4,096 BYTES</text>
+<rect x="979" y="47" width="194" height="194" fill="none" stroke="#9AA392" stroke-width="1"/>
+<rect x="980" y="48" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1004" y="48" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1028" y="48" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1052" y="48" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1076" y="48" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1100" y="48" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1124" y="48" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1148" y="48" width="24" height="24" fill="#F2F4EF"/>
+<rect x="980" y="72" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1004" y="72" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1028" y="72" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1052" y="72" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1076" y="72" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1100" y="72" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1124" y="72" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1148" y="72" width="24" height="24" fill="#DDE2D8"/>
+<rect x="980" y="96" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1004" y="96" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1028" y="96" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1052" y="96" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1076" y="96" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1100" y="96" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1124" y="96" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1148" y="96" width="24" height="24" fill="#F2F4EF"/>
+<rect x="980" y="120" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1004" y="120" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1028" y="120" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1052" y="120" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1076" y="120" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1100" y="120" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1124" y="120" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1148" y="120" width="24" height="24" fill="#DDE2D8"/>
+<rect x="980" y="144" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1004" y="144" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1028" y="144" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1052" y="144" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1076" y="144" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1100" y="144" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1124" y="144" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1148" y="144" width="24" height="24" fill="#F2F4EF"/>
+<rect x="980" y="168" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1004" y="168" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1028" y="168" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1052" y="168" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1076" y="168" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1100" y="168" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1124" y="168" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1148" y="168" width="24" height="24" fill="#DDE2D8"/>
+<rect x="980" y="192" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1004" y="192" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1028" y="192" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1052" y="192" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1076" y="192" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1100" y="192" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1124" y="192" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1148" y="192" width="24" height="24" fill="#F2F4EF"/>
+<rect x="980" y="216" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1004" y="216" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1028" y="216" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1052" y="216" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1076" y="216" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1100" y="216" width="24" height="24" fill="#DDE2D8"/>
+<rect x="1124" y="216" width="24" height="24" fill="#F2F4EF"/>
+<rect x="1148" y="216" width="24" height="24" fill="#DDE2D8"/>
+<circle cx="1088" cy="132" r="8" fill="#6E9B00"/>
+<rect x="1009" y="173" width="14" height="14" fill="#4E7A00"/>
+<circle cx="1136" cy="204" r="6" fill="none" stroke="#6E9B00" stroke-width="2"/>
+<text x="1077" y="272" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#5C665F">8 X 8 · 64 SQUARES · ONE FILE</text>
+</svg>

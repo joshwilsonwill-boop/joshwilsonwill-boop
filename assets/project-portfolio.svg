@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Selected work: joshua-wilson-portfolio">
+<rect width="1280" height="300" fill="#0A0D0C"/><rect x="0.5" y="0.5" width="1279" height="299" fill="none" stroke="#23282D" stroke-width="1"/>
+<text x="64" y="56" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#B5E61D">04.2</text><text x="120" y="56" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#858D87">/ PERSONAL SITE</text>
+<text x="64" y="98" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" fill="#E9EBE6">joshua-wilson-portfolio</text>
+<line x1="64" y1="118" x2="240" y2="118" stroke="#B5E61D" stroke-width="2"/>
+<text x="64" y="150" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="#E9EBE6">PERSONAL SITE, LIVE AT JOSHBUILDS.ME</text>
+<text x="64" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#858D87">NEXT.JS 16 · REACT 19 · TYPESCRIPT · TAILWIND 4</text>
+<rect x="620" y="64" width="596" height="196" fill="none" stroke="#23282D" stroke-width="1"/><line x1="620" y1="96" x2="1216" y2="96" stroke="#23282D" stroke-width="1"/>
+<circle cx="650" cy="80" r="4" fill="none" stroke="#858D87" stroke-width="1"/>
+<circle cx="668" cy="80" r="4" fill="none" stroke="#858D87" stroke-width="1"/>
+<circle cx="686" cy="80" r="4" fill="none" stroke="#858D87" stroke-width="1"/>
+<text x="1200" y="84" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#858D87">joshbuilds.me</text>
+<rect x="650" y="116" width="536" height="36" fill="none" stroke="#23282D" stroke-width="1"/><rect x="650" y="116" width="10" height="36" fill="#B5E61D"/><text x="918" y="139" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="#E9EBE6">NEXT.JS 16 · REACT 19</text>
+<rect x="650" y="166" width="536" height="36" fill="none" stroke="#23282D" stroke-width="1"/><rect x="650" y="166" width="10" height="36" fill="#B5E61D"/><text x="918" y="189" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="#E9EBE6">TYPESCRIPT · TAILWIND 4</text>
+<rect x="650" y="216" width="536" height="36" fill="none" stroke="#23282D" stroke-width="1"/><rect x="650" y="216" width="10" height="36" fill="#B5E61D"/><text x="918" y="239" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="#E9EBE6">THREE.JS · FRAMER MOTION · GSAP</text>
+</svg>
