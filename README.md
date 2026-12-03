@@ -61,7 +61,7 @@ The clusters feed each other. TypeScript, React, and Next.js carry the applicati
   <img src="assets/contribution-city-dark.svg" alt="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions over the last year">
 </picture>
 
-284 contributions in the last year, 30 active days, as of Dec 3, 2026. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week.
+292 contributions in the last year, 30 active days, as of Dec 3, 2026. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week.
 
 ---
 
