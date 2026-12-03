@@ -1,4 +1,4 @@
-<!-- SIGNAL ATLAS / REV 02 -->
+<!-- SIGNAL ATLAS / REV 03 -->
 <!-- EDIT: hero (assets/hero-dark.svg and assets/hero-light.svg) -->
 
 <picture>
@@ -21,7 +21,11 @@ I am Joshua Wilson, a software developer and applied AI engineer, and a computer
 
 **[Prometheus Studio](https://prometheusstudio.tech)** is an AI-powered video creation and editing platform for brands and creators. It is in active development. The public frontend is on GitHub, the backend is private, and the pipeline below is what is being built, not what has shipped.
 
-![Prometheus Studio pipeline schematic](assets/blueprint-prometheus.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/blueprint-prometheus.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/blueprint-prometheus-light.svg">
+  <img src="assets/blueprint-prometheus.svg" alt="Prometheus Studio pipeline schematic">
+</picture>
 
 [Prometheus Studio site](https://prometheusstudio.tech) · [Public frontend repo](https://github.com/joshwilsonwill-boop/SILICON-VALLEY-PROMETHEUS-FRONTEND-LATEST-DEXTER)
 
@@ -31,9 +35,27 @@ I am Joshua Wilson, a software developer and applied AI engineer, and a computer
 
 ### 04 / SELECTED WORK
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-x-content-os.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-x-content-os-light.svg">
+  <img src="assets/project-x-content-os.svg" alt="x-content-os editorial pipeline, draft to gate to review">
+</picture>
+
 **[x-content-os](https://github.com/joshwilsonwill-boop/x-content-os)** - A Python content operating system for X, with editorial intelligence, draft generation, quality gates, repetition detection, and Telegram review.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-portfolio-light.svg">
+  <img src="assets/project-portfolio.svg" alt="joshua-wilson-portfolio stack, Next.js, React, TypeScript, Tailwind, Three.js, Framer Motion, GSAP">
+</picture>
+
 **[joshua-wilson-portfolio](https://github.com/joshwilsonwill-boop/joshua-wilson-portfolio)** - My portfolio, live at [joshbuilds.me](https://joshbuilds.me), built with Next.js 16, React 19, TypeScript, Tailwind CSS 4, Three.js, Framer Motion, and GSAP.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-tiny-chess.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-tiny-chess-light.svg">
+  <img src="assets/project-tiny-chess.svg" alt="tiny-chess, an 8 by 8 chessboard, a chess engine in 4,096 bytes of Python">
+</picture>
 
 **[tiny-chess](https://github.com/joshwilsonwill-boop/tiny-chess)** - A chess engine in 4,096 bytes of Python, a complete experiment in doing more with less.
 
@@ -45,7 +67,11 @@ More small experiments live on [my repositories page](https://github.com/joshwil
 
 ### 05 / TECHNOLOGY CONSTELLATION
 
-![Technology constellation, five clusters around Prometheus Studio](assets/technology-constellation.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/technology-constellation.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/technology-constellation-light.svg">
+  <img src="assets/technology-constellation.svg" alt="Technology constellation, five clusters around Prometheus Studio">
+</picture>
 
 The clusters feed each other. TypeScript, React, and Next.js carry the application, Python carries the tooling, Supabase and PostgreSQL carry the data, OpenAI, Gemini, and Groq carry the language models, and Remotion and FFmpeg carry the creative engineering. Lime marks the core daily tools.
 
@@ -61,7 +87,11 @@ The clusters feed each other. TypeScript, React, and Next.js carry the applicati
   <img src="assets/contribution-city-dark.svg" alt="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions over the last year">
 </picture>
 
-292 contributions in the last year, 30 active days, as of Dec 3, 2026. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week.
+294 contributions in the last year, 30 active days, as of Dec 3, 2026. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week.
+
+The snake below is the animated version of the same real data, winding through every day of the year.
+
+![Contribution snake, an animated path winding through every day of the last year of GitHub contributions](assets/contribution-snake.svg)
 
 ---
 
@@ -82,6 +112,10 @@ The clusters feed each other. TypeScript, React, and Next.js carry the applicati
 
 ### 08 / CONTACT
 
-![Signature strip for Joshua Wilson](assets/signature.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/signature-light.svg">
+  <img src="assets/signature.svg" alt="Signature strip for Joshua Wilson">
+</picture>
 
 [Website](https://joshbuilds.me) · [Prometheus Studio](https://prometheusstudio.tech) · [X](https://x.com/gadflyrebel) · [LinkedIn](https://www.linkedin.com/in/joshua-wilson-55850b452) · [Telegram](https://t.me/josh_will)
