@@ -1,11 +1,12 @@
 # DORMANT, but fully working. GitHub Actions cannot run while the account
 # is locked for a billing issue, and billing will not be fixed, so do not
 # wait on this workflow. The static Contribution City SVGs, the
-# Contribution Snake SVG, and the README figures shipped in assets/ and
-# README.md are the contribution visualization, built from real Dec 3,
-# 2026 data by scripts/regenerate_all.py. This workflow is kept as the
-# regeneration path for whenever Actions becomes available: run it once
-# manually (workflow_dispatch) then, and leave it on the weekly schedule.
+# Contribution Snake SVGs (dark and light), and the README figures
+# shipped in assets/ and README.md are the contribution visualization,
+# built from real Dec 3, 2026 data by scripts/regenerate_all.py. This
+# workflow is kept as the regeneration path for whenever Actions becomes
+# available: run it once manually (workflow_dispatch) then, and leave it
+# on the weekly schedule.
 name: Contribution art
 
 on:
@@ -28,6 +29,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/contribution-city-dark.svg assets/contribution-city-light.svg assets/contribution-snake.svg README.md scripts/contribution-data-2026-12-03.json
+          git add assets/contribution-city-dark.svg assets/contribution-city-light.svg assets/contribution-snake.svg assets/contribution-snake-light.svg README.md scripts/contribution-data-2026-12-03.json
           git diff --cached --quiet || git commit -m "Regenerate contribution art and README figures"
           git push
