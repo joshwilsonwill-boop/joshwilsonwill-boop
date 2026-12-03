@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions over the last year">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions across the full contribution window">
 <rect width="1280" height="480" fill="__BG__"/>
 <line x1="0" y1="120" x2="1280" y2="120" stroke="__LINE__" stroke-width="1" opacity="0.5"/>
 <line x1="0" y1="220" x2="1280" y2="220" stroke="__LINE__" stroke-width="1" opacity="0.5"/>
 <line x1="0" y1="320" x2="1280" y2="320" stroke="__LINE__" stroke-width="1" opacity="0.5"/>
 <text x="64" y="48" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="__MUTED__">06 / CONTRIBUTION CITY</text>
-<text x="1216" y="48" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="__MUTED__">53 WEEKS / __RANGE__</text>
-<text x="64" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" fill="__TEXT__">A quiet year, then a build season.</text>
-<text x="64" y="118" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="__MUTED__">__TOTAL__ CONTRIBUTIONS / LAST YEAR &#183; __ACTIVE__ ACTIVE DAYS &#183; AS OF __ASOF__ &#183; PEAK WEEK __PEAK__</text>
+<text x="1216" y="48" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="__MUTED__">__WEEKS__ WEEKS / __RANGE__</text>
+<text x="64" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" fill="__TEXT__">A quiet stretch, then a build season.</text>
+<text x="64" y="118" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="__MUTED__">__TOTAL__ CONTRIBUTIONS ACROSS THE FULL CONTRIBUTION WINDOW &#183; __ACTIVE__ ACTIVE DAYS &#183; AS OF __ASOF__ &#183; PEAK WEEK __PEAK__</text>
 <!-- glowing horizon -->
 <line x1="0" y1="380" x2="1280" y2="380" stroke="__HORIZON__" stroke-width="6" opacity="0.18"/>
 <line x1="0" y1="380" x2="1280" y2="380" stroke="__HORIZON__" stroke-width="1.5" opacity="0.7"/>
 __TOWERS__
 __MONTHS__
-<text x="64" y="448" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="__MUTED__">LEGEND: TOWER HEIGHT = WEEKLY CONTRIBUTION INTENSITY, GITHUB LEVELS 0-4 PER DAY, SUMMED.</text>
+<text x="64" y="448" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.5" fill="__MUTED__">LEGEND: TOWER HEIGHT = WEEKLY CONTRIBUTION INTENSITY, GITHUB LEVELS 0-4 PER DAY, SUMMED.</text>
 __LEGEND__
 </svg>

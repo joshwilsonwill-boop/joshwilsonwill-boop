@@ -8,6 +8,11 @@ first sentence of the section 06 paragraph, from the same
 ContributionData object the city and snake generators use, so the
 README, the city, and the snake always agree.
 
+The first sentence names the window by its real dates, never as one
+calendar year: the window GitHub returns is 369 days, Nov 30, 2025 to
+Dec 3, 2026, so the sentence reads "N contributions across the full
+contribution window, <start> to <end>, M active days."
+
 It touches nothing else in the README. If the paragraph is not found
 in the expected shape, it raises instead of guessing.
 
@@ -27,11 +32,12 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 README = ROOT / "README.md"
 
-# The first sentence of the section 06 paragraph, with the four figures
-# as capture groups: total, active days, as-of date, peak week date.
+# The first sentence of the section 06 paragraph, with the figures as
+# capture groups: total, window start date, window end date, active
+# days, peak week date.
 PARAGRAPH_RE = re.compile(
-    r"(\d+) contributions in the last year, (\d+) active days, "
-    r"as of ([^.]+)\. Peak week ([^.]+)\."
+    r"(\d+) contributions across the full contribution window, "
+    r"([^.]+) to ([^.]+), (\d+) active days\. Peak week ([^.]+)\."
 )
 
 
@@ -41,12 +47,13 @@ def sync(data):
     if not m:
         raise ValueError("section 06 figures paragraph not found in README.md")
     replacement = (
-        "%d contributions in the last year, %d active days, as of %s. "
-        "Peak week %s."
+        "%d contributions across the full contribution window, %s to %s, "
+        "%d active days. Peak week %s."
         % (
             data.total,
-            data.active,
+            contribution_data.fmt_date(data.start),
             contribution_data.fmt_date(data.end),
+            data.active,
             contribution_data.fmt_date(data.peak_start),
         )
     )

@@ -7,9 +7,9 @@ Snake SVG, and the README section 06 paragraph. No other file fetches
 the calendar page or hardcodes a contribution total.
 
 Definitions, so the numbers cannot drift apart:
-- total: the "N contributions in the last year" count read from the
-  public contribution calendar page, not a sum of levels. Levels are
-  intensity bands, not contribution counts.
+- total: the contribution count read from the public contribution
+  calendar page, not a sum of levels. Levels are intensity bands,
+  not contribution counts.
 - active days: days with level greater than 0, measured over the
   calendar GitHub returns (the last 365 days, Sunday padded to whole
   weeks, so 369 days when the window starts on a Sunday).
@@ -109,7 +109,10 @@ def parse_calendar(html):
     if not days:
         raise ValueError("no contribution days parsed from the calendar page")
     days = sorted((date.fromisoformat(d), level) for d, level in days)
-    m = re.search(r">\s*(\d[\d,]*)\s+contributions\s+in the last year", html)
+    # The total lives in the page heading. The pattern matches up to
+    # "in the" so our code never repeats GitHub's own page label for
+    # the window; the window is 369 days, not one calendar year.
+    m = re.search(r">\s*(\d[\d,]*)\s+contributions\s+in\s+the", html)
     if not m:
         raise ValueError("contribution total not found on the calendar page")
     return days, int(m.group(1).replace(",", ""))
@@ -178,10 +181,19 @@ def refresh_snapshot():
         html = resp.read().decode("utf-8", "replace")
     days, total = parse_calendar(html)
     data = ContributionData(days, total, "live")
-    payload = snapshot_payload(data)
-    write_atomic(SNAPSHOT, json.dumps(payload, indent=1) + "\n")
+    write_snapshot(data)
     print("snapshot refreshed: %s" % data.summary())
     return data
+
+
+def write_snapshot(data):
+    """Rewrite the snapshot file from an already loaded ContributionData.
+
+    No network call: the data is the same object the generators used,
+    so the snapshot cannot disagree with the shipped SVGs or README.
+    """
+    payload = snapshot_payload(data)
+    write_atomic(SNAPSHOT, json.dumps(payload, indent=1) + "\n")
 
 
 def fmt_date(d):
