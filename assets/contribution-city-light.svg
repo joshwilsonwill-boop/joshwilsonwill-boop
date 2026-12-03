@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions over the last year">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions across the full contribution window">
 <rect width="1280" height="480" fill="#F2F4EF"/>
 <line x1="0" y1="120" x2="1280" y2="120" stroke="#C9CFC6" stroke-width="1" opacity="0.5"/>
 <line x1="0" y1="220" x2="1280" y2="220" stroke="#C9CFC6" stroke-width="1" opacity="0.5"/>
 <line x1="0" y1="320" x2="1280" y2="320" stroke="#C9CFC6" stroke-width="1" opacity="0.5"/>
 <text x="64" y="48" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#5C665F">06 / CONTRIBUTION CITY</text>
 <text x="1216" y="48" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#5C665F">53 WEEKS / NOV 30, 2025 TO DEC 3, 2026</text>
-<text x="64" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" fill="#101613">A quiet year, then a build season.</text>
-<text x="64" y="118" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#5C665F">294 CONTRIBUTIONS / LAST YEAR &#183; 30 ACTIVE DAYS &#183; AS OF DEC 3, 2026 &#183; PEAK WEEK NOV 22, 2026</text>
+<text x="64" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" fill="#101613">A quiet stretch, then a build season.</text>
+<text x="64" y="118" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#5C665F">300 CONTRIBUTIONS ACROSS THE FULL CONTRIBUTION WINDOW &#183; 30 ACTIVE DAYS &#183; AS OF DEC 3, 2026 &#183; PEAK WEEK NOV 22, 2026</text>
 <!-- glowing horizon -->
 <line x1="0" y1="380" x2="1280" y2="380" stroke="#6E9B00" stroke-width="6" opacity="0.18"/>
 <line x1="0" y1="380" x2="1280" y2="380" stroke="#6E9B00" stroke-width="1.5" opacity="0.7"/>
@@ -224,9 +224,11 @@
 <line x1="1108" y1="362" x2="1116" y2="358" stroke="#8AA81F" stroke-width="0.75"/>
 <line x1="1100" y1="367" x2="1108" y2="371" stroke="#8AA81F" stroke-width="0.75"/>
 <line x1="1108" y1="371" x2="1116" y2="367" stroke="#8AA81F" stroke-width="0.75"/>
-<polygon points="1128,264 1136,268 1128,272 1120,268" fill="#B5E61D" stroke="#8AA81F" stroke-width="0.75"/>
-<polygon points="1120,268 1128,272 1128,380 1120,376" fill="#8AA81F" stroke="#8AA81F" stroke-width="0.75"/>
-<polygon points="1128,272 1136,268 1136,376 1128,380" fill="#6B8E00" stroke="#8AA81F" stroke-width="0.75"/>
+<polygon points="1128,255 1136,259 1128,263 1120,259" fill="#B5E61D" stroke="#8AA81F" stroke-width="0.75"/>
+<polygon points="1120,259 1128,263 1128,380 1120,376" fill="#8AA81F" stroke="#8AA81F" stroke-width="0.75"/>
+<polygon points="1128,263 1136,259 1136,376 1128,380" fill="#6B8E00" stroke="#8AA81F" stroke-width="0.75"/>
+<line x1="1120" y1="268" x2="1128" y2="272" stroke="#8AA81F" stroke-width="0.75"/>
+<line x1="1128" y1="272" x2="1136" y2="268" stroke="#8AA81F" stroke-width="0.75"/>
 <line x1="1120" y1="277" x2="1128" y2="281" stroke="#8AA81F" stroke-width="0.75"/>
 <line x1="1128" y1="281" x2="1136" y2="277" stroke="#8AA81F" stroke-width="0.75"/>
 <line x1="1120" y1="286" x2="1128" y2="290" stroke="#8AA81F" stroke-width="0.75"/>
