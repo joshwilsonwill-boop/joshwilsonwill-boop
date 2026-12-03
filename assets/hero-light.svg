@@ -129,7 +129,7 @@
 <text x="64" y="52" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#6E9B00">01 / SIGNAL</text>
 <text x="1216" y="52" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#5C665F">LAGOS, NG</text>
 <text x="1216" y="76" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#5C665F">EST. 2026</text>
-<text x="64" y="76" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#5C665F">SIGNAL ATLAS / REV 03</text>
+<text x="64" y="76" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#5C665F">SIGNAL ATLAS / REV 04</text>
 <!-- name -->
 <text x="60" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="bold" fill="#101613" letter-spacing="1">JOSHUA <tspan fill="#6E9B00">WILSON</tspan></text>
 <text x="64" y="322" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="2.5" fill="#101613">SOFTWARE DEVELOPER &#183; APPLIED AI &#183; CO-FOUNDER, PROMETHEUS STUDIO</text>
