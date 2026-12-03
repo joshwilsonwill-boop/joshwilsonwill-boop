@@ -1,0 +1,32 @@
+# DORMANT, but fully working. GitHub Actions cannot run while the account
+# is locked for a billing issue, and billing will not be fixed, so do not
+# wait on this workflow. The static Contribution City SVGs shipped in
+# assets/ are the contribution visualization, built from real Dec 3, 2026
+# data. This workflow is kept as the regeneration path for whenever
+# Actions becomes available: run it once manually (workflow_dispatch)
+# then, and leave it on the weekly schedule.
+name: Contribution art
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+      - name: Regenerate Contribution City SVGs
+        run: python3 scripts/generate_contribution_city.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-city-dark.svg assets/contribution-city-light.svg
+          git diff --cached --quiet || git commit -m "Regenerate Contribution City SVGs"
+          git push
