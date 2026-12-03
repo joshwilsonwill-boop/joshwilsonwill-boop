@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Joshua Wilson, Software Developer and AI Engineer, Co-founder of Prometheus Studio">
+  <title>Joshua Wilson, Software Developer and AI Engineer</title>
+  <desc>Dark charcoal hero banner with a lime accent rule, name, tagline, and three short identity chips.</desc>
+  <rect width="1280" height="360" fill="#0E1113"/>
+  <g stroke="#161B1F" stroke-width="1">
+    <line x1="160" y1="0" x2="160" y2="360"/>
+    <line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="480" y1="0" x2="480" y2="360"/>
+    <line x1="640" y1="0" x2="640" y2="360"/>
+    <line x1="800" y1="0" x2="800" y2="360"/>
+    <line x1="960" y1="0" x2="960" y2="360"/>
+    <line x1="1120" y1="0" x2="1120" y2="360"/>
+    <line x1="0" y1="90" x2="1280" y2="90"/>
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="270" x2="1280" y2="270"/>
+  </g>
+  <rect x="80" y="52" width="10" height="10" fill="#B5E61D"/>
+  <text x="102" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#8A9199">JOSHBUILDS.ME</text>
+  <text x="1200" y="62" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#8A9199">GITHUB PROFILE</text>
+  <rect x="80" y="88" width="64" height="4" fill="#B5E61D"/>
+  <text x="80" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="1" fill="#EDEDE8">JOSHUA WILSON</text>
+  <text x="80" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#B5E61D">Software Developer. AI Engineer.</text>
+  <text x="80" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#8A9199">Co-founder, Prometheus Studio.</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#EDEDE8">
+    <rect x="80" y="300" width="188" height="34" rx="17" fill="#161B1F" stroke="#23282D"/>
+    <text x="174" y="322" text-anchor="middle">CS student, AE-FUNAI</text>
+    <rect x="284" y="300" width="222" height="34" rx="17" fill="#161B1F" stroke="#23282D"/>
+    <text x="395" y="322" text-anchor="middle">Building Prometheus Studio</text>
+    <rect x="522" y="300" width="104" height="34" rx="17" fill="#161B1F" stroke="#23282D"/>
+    <text x="574" y="322" text-anchor="middle">Nigeria</text>
+  </g>
+</svg>
