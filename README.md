@@ -84,14 +84,18 @@ The clusters feed each other. TypeScript, React, and Next.js carry the applicati
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-city-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/contribution-city-light.svg">
-  <img src="assets/contribution-city-dark.svg" alt="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions over the last year">
+  <img src="assets/contribution-city-dark.svg" alt="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions across the full contribution window">
 </picture>
 
-294 contributions in the last year, 30 active days, as of Dec 3, 2026. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week.
+300 contributions across the full contribution window, Nov 30, 2025 to Dec 3, 2026, 30 active days. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week. Active days means days with at least one contribution in the window.
 
-The snake below is the animated version of the same real data, winding through every day of the year.
+The snake below is the animated version of the same real data, winding through every day of the window.
 
-![Contribution snake, an animated path winding through every day of the last year of GitHub contributions](assets/contribution-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-snake-light.svg">
+  <img src="assets/contribution-snake.svg" alt="Contribution snake, an animated path winding through every day of the full contribution window">
+</picture>
 
 ---
 
