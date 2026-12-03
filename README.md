@@ -1,107 +1,87 @@
-<!-- EDIT: hero -->
-<!-- The hero and status images live in assets/. Replace the SVG files to change the look. Keep the filenames the same. -->
-![Joshua Wilson, Software Developer and AI Engineer, Co-founder of Prometheus Studio](assets/hero.svg)
-![Status: building Prometheus Studio. Focus: agentic AI. Stack: TypeScript and Python. Location: Nigeria, West Africa Time.](assets/status.svg)
+<!-- SIGNAL ATLAS / REV 02 -->
+<!-- EDIT: hero (assets/hero-dark.svg and assets/hero-light.svg) -->
 
-<!-- EDIT: terminal intro -->
-<!-- Short intro only. Keep it to four lines so it stays readable on mobile. -->
-```text
-joshua@engineering-desk:~$ whoami
-Joshua Wilson, CS student at AE-FUNAI and software developer in Nigeria.
-I build software, experiment with AI, and explore intelligent automation.
-Currently co-founding Prometheus Studio, an AI video production platform.
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" alt="Signal Atlas hero banner for Joshua Wilson, software developer and applied AI engineer, co-founder of Prometheus Studio">
+</picture>
 
----
+<!-- EDIT: field-notes -->
 
-<!-- EDIT: projects -->
-<!-- To add a project, copy one table cell, keep the name, description, tech, and status format. -->
-## What I am building
+### 02 / FIELD NOTES
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://prometheusstudio.tech">Prometheus Studio</a></h3>
-      <p>AI-powered video production platform for brands and creators.</p>
-      <p><strong>Tech:</strong> TypeScript, React, Next.js, Remotion, FFmpeg, Supabase, PostgreSQL, OpenAI, Gemini, Groq</p>
-      <p><strong>Status:</strong> In active development</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/joshwilsonwill-boop/x-content-os">x-content-os</a></h3>
-      <p>Python editorial operating system for X, with idea capture, RSS intelligence, draft generation, and Telegram review.</p>
-      <p><strong>Tech:</strong> Python, SQLite, SQLAlchemy, Telegram Bot API, X API v2</p>
-      <p><strong>Status:</strong> Phase 6 complete, not yet fully production-ready</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/joshwilsonwill-boop/joshua-wilson-portfolio">joshua-wilson-portfolio</a></h3>
-      <p>Personal portfolio site, live at <a href="https://joshbuilds.me">joshbuilds.me</a>.</p>
-      <p><strong>Tech:</strong> Next.js 16, React 19, TypeScript, Tailwind CSS 4, Three.js, Framer Motion, GSAP</p>
-      <p><strong>Status:</strong> Live</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/joshwilsonwill-boop/tiny-chess">tiny-chess</a></h3>
-      <p>A chess engine in 4,096 bytes of Python.</p>
-      <p><strong>Tech:</strong> Python</p>
-      <p><strong>Status:</strong> Complete experiment</p>
-    </td>
-  </tr>
-</table>
-
-Other public work is mostly small make.fun game experiments in JavaScript and Python. See the full list on [my repositories page](https://github.com/joshwilsonwill-boop?tab=repositories).
-
-### How Prometheus Studio works, simplified
-
-![How Prometheus Studio works, simplified: raw footage and ideas, transcription and LLM understanding, edit engine with Remotion and FFmpeg, publish-ready video.](assets/architecture.svg)
+I am Joshua Wilson, a software developer and applied AI engineer, and a computer science student at AE-FUNAI. I build Prometheus Studio, an AI-powered video creation and editing platform, and I work on applied AI systems, developer tooling, and cybersecurity. This profile is my engineering atlas: what I build, what I use, and what I am learning next.
 
 ---
 
-<!-- EDIT: tech -->
-<!-- Keep this list to verified technologies only. Add a row when a new category is needed. -->
-## Technology ecosystem
+<!-- EDIT: currently-building -->
 
-| Area | Technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python |
-| Frontend and application | React, Next.js, Remotion, Tailwind CSS |
-| Backend and data | Supabase, PostgreSQL, SQLite |
-| AI and automation | OpenAI APIs, Google Gemini, Groq, LLM application engineering |
-| Tools | Git, GitHub, FFmpeg |
+### 03 / CURRENTLY BUILDING
+
+**[Prometheus Studio](https://prometheusstudio.tech)** is an AI-powered video creation and editing platform for brands and creators. It is in active development. The public frontend is on GitHub, the backend is private, and the pipeline below is what is being built, not what has shipped.
+
+![Prometheus Studio pipeline schematic](assets/blueprint-prometheus.svg)
+
+[Prometheus Studio site](https://prometheusstudio.tech) · [Public frontend repo](https://github.com/joshwilsonwill-boop/SILICON-VALLEY-PROMETHEUS-FRONTEND-LATEST-DEXTER)
 
 ---
 
-<!-- EDIT: activity -->
-<!-- These cards are generated live by github-readme-stats. The rest of this profile does not depend on them. -->
-## GitHub activity
+<!-- EDIT: selected-work -->
 
-48 public repositories. 283 contributions in the last year, as of Dec 3, 2026. Languages used across public repositories include TypeScript, Python, and JavaScript. See the contribution graph on this profile for the full picture.
+### 04 / SELECTED WORK
 
-<!-- The live stats cards were removed Dec 3, 2026 because github-readme-stats returned 503 DEPLOYMENT_PAUSED, and the contribution snake image was removed because the snake workflow cannot run while the account is locked for billing. Restore both after billing is fixed and the snake workflow has run once and created the output branch. -->
+**[x-content-os](https://github.com/joshwilsonwill-boop/x-content-os)** - A Python content operating system for X, with editorial intelligence, draft generation, quality gates, repetition detection, and Telegram review.
+
+**[joshua-wilson-portfolio](https://github.com/joshwilsonwill-boop/joshua-wilson-portfolio)** - My portfolio, live at [joshbuilds.me](https://joshbuilds.me), built with Next.js 16, React 19, TypeScript, Tailwind CSS 4, Three.js, Framer Motion, and GSAP.
+
+**[tiny-chess](https://github.com/joshwilsonwill-boop/tiny-chess)** - A chess engine in 4,096 bytes of Python, a complete experiment in doing more with less.
+
+More small experiments live on [my repositories page](https://github.com/joshwilsonwill-boop?tab=repositories).
 
 ---
 
-<!-- EDIT: exploring -->
-<!-- Update this list as interests change. Keep it to six items or fewer. -->
-## Currently exploring
+<!-- EDIT: technology-constellation -->
+
+### 05 / TECHNOLOGY CONSTELLATION
+
+![Technology constellation, five clusters around Prometheus Studio](assets/technology-constellation.svg)
+
+The clusters feed each other. TypeScript, React, and Next.js carry the application, Python carries the tooling, Supabase and PostgreSQL carry the data, OpenAI, Gemini, and Groq carry the language models, and Remotion and FFmpeg carry the creative engineering. Lime marks the core daily tools.
+
+---
+
+<!-- EDIT: contribution-city -->
+
+### 06 / CONTRIBUTION CITY
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-city-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-city-light.svg">
+  <img src="assets/contribution-city-dark.svg" alt="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions over the last year">
+</picture>
+
+284 contributions in the last year, 30 active days, as of Dec 3, 2026. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week.
+
+---
+
+<!-- EDIT: current-explorations -->
+
+### 07 / CURRENT EXPLORATIONS
 
 - Agentic AI systems
 - LLM application engineering
 - Autonomous software workflows
 - AI-powered developer tools
-- Cybersecurity research
+- Cybersecurity
 - Software architecture
 
 ---
 
 <!-- EDIT: contact -->
-<!-- Keep links to verified profiles only. -->
-## Contact and collaboration
 
-I am open to technical conversation and collaboration, especially around AI applications, developer tools, and video production workflows. The best starting point is my portfolio, or a message on X or Telegram.
+### 08 / CONTACT
 
-- Portfolio: [joshbuilds.me](https://joshbuilds.me)
-- Prometheus Studio: [prometheusstudio.tech](https://prometheusstudio.tech)
-- X: [@gadflyrebel](https://x.com/gadflyrebel)
-- LinkedIn: [Joshua Wilson](https://www.linkedin.com/in/joshua-wilson-55850b452)
-- Telegram: [@josh_will](https://t.me/josh_will)
+![Signature strip for Joshua Wilson](assets/signature.svg)
+
+[Website](https://joshbuilds.me) · [Prometheus Studio](https://prometheusstudio.tech) · [X](https://x.com/gadflyrebel) · [LinkedIn](https://www.linkedin.com/in/joshua-wilson-55850b452) · [Telegram](https://t.me/josh_will)

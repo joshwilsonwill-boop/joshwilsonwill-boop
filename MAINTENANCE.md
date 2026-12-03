@@ -1,51 +1,46 @@
-# Maintenance
+# SIGNAL ATLAS / REV 02 - Maintenance guide
 
-This repository is the GitHub profile README for **joshwilsonwill-boop**. GitHub shows the `README.md` in a public repository named exactly after the account, so keep the repository name unchanged.
+## Palette
+
+- Background: `#0A0D0C`
+- Accent lime: `#B5E61D`, used deliberately, twice-ish per asset, never everything glowing
+- Pale electric green: `#D8F7A0`, sparingly
+- Text: `#E9EBE6`, secondary text: `#858D87`
+- Lines and borders: `#23282D`
+- Light variants: background `#F2F4EF`, ink `#101613`, muted `#5C665F`, same lime accent
 
 ## Files
 
-- `README.md`: the profile page. Sections are marked with `<!-- EDIT: ... -->` comments.
-- `assets/hero.svg`: 1280 x 360 hero banner. Name, tagline, and three identity chips.
-- `assets/status.svg`: 1280 x 64 status strip. Four short facts, separated by lime dots.
-- `assets/architecture.svg`: 1280 x 300 simplified Prometheus Studio flow diagram.
-- `.github/workflows/snake.yml`: daily workflow that builds the contribution snake.
+- `README.md` - Swiss layout, numbered sections 01 to 08. Editable sections are marked with HTML comments, for example `<!-- EDIT: field-notes -->`.
+- `assets/hero-dark.svg` and `assets/hero-light.svg` - Aurora Signal hero, 1280x420. One filter-heavy asset only: the aurora uses feTurbulence plus feDisplacementMap, with slow SMIL animation.
+- `assets/blueprint-prometheus.svg` - Prometheus pipeline schematic, 1280x520. The hand-wobble filter applies to linework only, never to text.
+- `assets/technology-constellation.svg` - Technology constellation, 1280x560. Labels are static for legibility. Only the orbit rings rotate, slowly, and the centre node pulses.
+- `assets/contribution-city-dark.svg` and `assets/contribution-city-light.svg` - Contribution City, 1280x480, generated from real data. Do not hand-edit the towers. Regenerate instead, see below.
+- `assets/signature.svg` - Closing signature strip, 1280x120.
+- `scripts/contribution-city-template.svg` - The city template. The generator reads this file, it does not duplicate its geometry.
+- `scripts/generate_contribution_city.py` - Regenerates both city SVGs from the live public contribution calendar. Stdlib only, no token, no secrets.
 
-## SVG assets
+## How to edit each SVG
 
-All three SVGs are self-contained. They use no external fonts, images, or JavaScript, and they use the system font stack so they render the same on GitHub.
+Edit the SVG text directly in any text editor. Keep text inside the viewBox, keep the two type styles per asset (Georgia serif for big names, monospace for labels), and keep lime restrained. After editing, validate with a Python XML parser and render a PNG to check for collisions before committing.
 
-Colours:
+## How to regenerate the city
 
-- Background: `#0E1113`
-- Card background: `#161B1F`
-- Border: `#23282D`
-- Text: `#EDEDE8`
-- Muted text: `#8A9199`
-- Accent: `#B5E61D`
+Run `python3 scripts/generate_contribution_city.py` from the signal-atlas directory. It fetches https://github.com/users/joshwilsonwill-boop/contributions, parses data-date and data-level, sums levels per week, and rewrites both city SVGs. If the fetch fails it falls back to the verified Dec 3, 2026 snapshot embedded in the script, and says so in its output. This manual run is the permanent refresh path. The workflow is only a dormant alternative, see below.
 
-To edit an SVG, change the text or colours in the file, commit, and check the profile. Keep text short so it does not overflow the fixed canvas. After editing, validate the file with `python3 -c "import xml.etree.ElementTree as ET; ET.parse('assets/hero.svg')"`, using the matching filename.
+## Billing lock and regeneration
 
-## Editing README sections
+GitHub Actions on this account is LOCKED for a billing issue, and billing will not be fixed, so do not wait on it. The shipped city SVGs are static files built from real Dec 3, 2026 data and are the contribution visualization, permanently, not a placeholder. Nothing in the README or the design depends on a workflow run ever happening. To refresh the city later, run the script manually, see "How to regenerate the city" above, and commit the rewritten SVGs. The "Contribution art" workflow stays in the build, fully working, as the regeneration path for whenever Actions becomes available. If that ever happens, run it once manually to confirm it works, then leave it on its weekly schedule (Mondays 05:17 UTC).
 
-- Hero: replace `assets/hero.svg`, keep the filename. Edit the alt text in `README.md` if the wording changes.
-- Terminal intro: edit the fenced text block. Keep it to four lines.
-- Projects: copy one table cell in the projects table, then change the name, link, description, tech line, and status line. Keep descriptions to one sentence and use verified links only.
-- Architecture: edit `assets/architecture.svg`. The caption in `README.md` says the diagram is simplified, keep that wording.
-- Technology ecosystem: edit the Markdown table. Add a technology only if it is used in real work, and add a row only if a new category is needed.
-- GitHub activity: the stats cards use `github-readme-stats` with the colours above. If that service is down, the rest of the profile still renders.
-- Currently exploring: edit the bullet list. Keep it to six items or fewer.
-- Contact: keep links to verified profiles only.
+## What NOT to claim
 
-## Contribution snake workflow
+- Do not label any Prometheus pipeline stage as shipped. Every node is tagged BUILDING, and the pipeline is in active development.
+- Do not add fake stats, streaks, percentages, or achievements. Contribution numbers come from the generator only.
+- Do not reintroduce third-party stats cards. The v1 README had a stale HTML comment claiming stats cards were generated live by github-readme-stats. That service returned 503 and the comment was wrong. Do not reintroduce it, or any stats card, without verifying the service is live first.
+- Do not present every technology as an advanced skill. The constellation shows tools used, not skill levels.
 
-`.github/workflows/snake.yml` runs daily at 00:00 UTC and can also be run manually from the Actions tab. It uses `Platane/snk@v3` to build `github-contribution-grid-snake.svg` and `github-contribution-grid-snake-dark.svg`, then pushes them to the `output` branch.
+## Known compromises
 
-The snake image in `README.md` loads from that branch, so it will not appear until the workflow has run at least once. After the first run, check the profile to confirm it loads.
-
-## Publishing checklist
-
-1. Create a public repository named exactly `joshwilsonwill-boop`.
-2. Copy all files in this folder into it, keeping the same paths.
-3. Commit and push to the default branch.
-4. Run the snake workflow once from the Actions tab.
-5. Open https://github.com/joshwilsonwill-boop and check the hero, status strip, project table, diagram, stats, and snake.
+- The blueprint and constellation SVGs ship dark only. On a light GitHub theme they render as dark schematics, which is intentional for the blueprint look, but they do not flip like the hero and city do.
+- The hero light variant uses a darkened lime (`#6E9B00`) for the WILSON name, because pure lime `#B5E61D` is unreadable on the light ground.
+- The contribution skyline is honest about the data: mostly low towers, with the tallest cluster at the far right for the late November build season. Do not smooth it.
