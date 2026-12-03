@@ -1,4 +1,4 @@
-<!-- SIGNAL ATLAS / REV 03 -->
+<!-- SIGNAL ATLAS / REV 04 -->
 <!-- EDIT: hero (assets/hero-dark.svg and assets/hero-light.svg) -->
 
 <picture>

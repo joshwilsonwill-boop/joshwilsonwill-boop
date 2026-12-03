@@ -1,4 +1,4 @@
-# SIGNAL ATLAS / REV 03 - Maintenance guide
+# SIGNAL ATLAS / REV 04 - Maintenance guide
 
 ## Palette
 
