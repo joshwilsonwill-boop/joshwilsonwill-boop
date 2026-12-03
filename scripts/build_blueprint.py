@@ -98,7 +98,7 @@ def build(pal):
         f'<text x="64" y="48" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{pal["MUTED"]}">03 / CURRENTLY BUILDING</text>'
     )
     parts.append(
-        f'<text x="1216" y="48" text-anchor="end" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{pal["MUTED"]}">SHEET 01 / REV 03</text>'
+        f'<text x="1216" y="48" text-anchor="end" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{pal["MUTED"]}">SHEET 01 / REV 04</text>'
     )
     parts.append(
         f'<text x="64" y="92" font-family="{SERIF}" font-size="30" font-weight="bold" fill="{pal["TEXT"]}">Prometheus Studio pipeline</text>'
