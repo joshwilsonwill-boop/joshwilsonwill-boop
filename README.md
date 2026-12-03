@@ -75,13 +75,9 @@ Other public work is mostly small make.fun game experiments in JavaScript and Py
 <!-- These cards are generated live by github-readme-stats. The rest of this profile does not depend on them. -->
 ## GitHub activity
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=joshwilsonwill-boop&amp;show_icons=true&amp;bg_color=0E1113&amp;title_color=B5E61D&amp;text_color=EDEDE8&amp;icon_color=B5E61D&amp;border_color=23282D" width="49%" alt="GitHub stats for joshwilsonwill-boop" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshwilsonwill-boop&amp;layout=compact&amp;bg_color=0E1113&amp;title_color=B5E61D&amp;text_color=EDEDE8&amp;border_color=23282D" width="49%" alt="Most used languages for joshwilsonwill-boop" />
-</p>
+48 public repositories. 283 contributions in the last year, as of Dec 3, 2026. Languages used across public repositories include TypeScript, Python, and JavaScript. See the contribution graph on this profile for the full picture.
 
-<!-- The snake image below appears after the first run of the Generate contribution snake workflow. It writes the file to the output branch. Until then, this image will not load, and that is expected. -->
-![GitHub contribution snake for joshwilsonwill-boop](https://raw.githubusercontent.com/joshwilsonwill-boop/joshwilsonwill-boop/output/github-contribution-grid-snake-dark.svg)
+<!-- The live stats cards were removed Dec 3, 2026 because github-readme-stats returned 503 DEPLOYMENT_PAUSED, and the contribution snake image was removed because the snake workflow cannot run while the account is locked for billing. Restore both after billing is fixed and the snake workflow has run once and created the output branch. -->
 
 ---
 
