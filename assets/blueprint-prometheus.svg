@@ -109,10 +109,10 @@
 <line x1="1066.7" y1="0" x2="1066.7" y2="520" stroke="#FFFFFF" stroke-width="1" opacity="0.04"/>
 <line x1="1173.3" y1="0" x2="1173.3" y2="520" stroke="#FFFFFF" stroke-width="1" opacity="0.04"/>
 <line x1="1280.0" y1="0" x2="1280.0" y2="520" stroke="#FFFFFF" stroke-width="1" opacity="0.04"/>
-<text x="64" y="48" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#858D87">03 / CURRENTLY BUILDING</text>
-<text x="1216" y="48" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#858D87">SHEET 01 / REV 02</text>
+<text x="64" y="48" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#858D87">03 / CURRENTLY BUILDING</text>
+<text x="1216" y="48" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#858D87">SHEET 01 / REV 03</text>
 <text x="64" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#E9EBE6">Prometheus Studio pipeline</text>
-<text x="64" y="118" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#858D87">AI-ASSISTED VIDEO CREATION, FROM RAW FOOTAGE TO PUBLISH-READY OUTPUT</text>
+<text x="64" y="118" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#858D87">AI-ASSISTED VIDEO CREATION, FROM RAW FOOTAGE TO PUBLISH-READY OUTPUT</text>
 <g filter="url(#wobble)" fill="none" stroke="#3A4140" stroke-width="1.5">
 <line x1="80" y1="252" x2="1196" y2="252" stroke="#858D87" stroke-width="1.5" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
 <circle cx="140" cy="252" r="34" fill="#0A0D0C" stroke="#858D87"/>
@@ -131,46 +131,46 @@
 <text x="140" y="261" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#E9EBE6">01</text>
 <text x="140" y="196" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#E9EBE6">INGEST</text>
 <line x1="140" y1="206" x2="140" y2="216" stroke="#B5E61D" stroke-width="2"/>
-<text x="140" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">raw footage</text>
-<text x="140" y="334" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">and ideas</text>
-<text x="140" y="352" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#D8F7A0">S3 upload</text>
+<text x="140" y="314" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">raw footage</text>
+<text x="140" y="336" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">and ideas</text>
+<text x="140" y="360" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#D8F7A0">S3 upload</text>
 <text x="330" y="261" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#E9EBE6">02</text>
 <text x="330" y="196" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#E9EBE6">UNDERSTAND</text>
 <line x1="330" y1="206" x2="330" y2="216" stroke="#B5E61D" stroke-width="2"/>
-<text x="330" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">transcription</text>
-<text x="330" y="334" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">and LLM</text>
-<text x="330" y="352" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#D8F7A0">Gemini / OpenAI / Groq</text>
+<text x="330" y="314" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">transcription</text>
+<text x="330" y="336" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">and LLM</text>
+<text x="330" y="360" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#D8F7A0">Gemini / OpenAI / Groq</text>
 <text x="520" y="261" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#E9EBE6">03</text>
 <text x="520" y="196" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#E9EBE6">EDIT</text>
 <line x1="520" y1="206" x2="520" y2="216" stroke="#B5E61D" stroke-width="2"/>
-<text x="520" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">AI-assisted</text>
-<text x="520" y="334" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">edit decisions</text>
+<text x="520" y="314" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">AI-assisted</text>
+<text x="520" y="336" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">edit decisions</text>
 <text x="710" y="261" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#E9EBE6">04</text>
 <text x="710" y="196" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#E9EBE6">MOTION</text>
 <line x1="710" y1="206" x2="710" y2="216" stroke="#B5E61D" stroke-width="2"/>
-<text x="710" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">kinetic typography</text>
-<text x="710" y="334" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">and overlays</text>
-<text x="710" y="352" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#D8F7A0">Remotion</text>
+<text x="710" y="314" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">kinetic typography</text>
+<text x="710" y="336" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">and overlays</text>
+<text x="710" y="360" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#D8F7A0">Remotion</text>
 <text x="900" y="261" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#E9EBE6">05</text>
 <text x="900" y="196" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#E9EBE6">RENDER</text>
 <line x1="900" y1="206" x2="900" y2="216" stroke="#B5E61D" stroke-width="2"/>
-<text x="900" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">FFmpeg</text>
-<text x="900" y="334" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">render pipeline</text>
+<text x="900" y="314" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">FFmpeg</text>
+<text x="900" y="336" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">render pipeline</text>
 <text x="1090" y="261" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#E9EBE6">06</text>
 <text x="1090" y="196" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#E9EBE6">OUTPUT</text>
 <line x1="1090" y1="206" x2="1090" y2="216" stroke="#B5E61D" stroke-width="2"/>
-<text x="1090" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">publish-ready</text>
-<text x="1090" y="334" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#858D87">video</text>
+<text x="1090" y="314" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">publish-ready</text>
+<text x="1090" y="336" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#858D87">video</text>
 <g fill="none" stroke="#858D87" stroke-width="1">
 <line x1="80" y1="410" x2="1200" y2="410"/>
 <line x1="80" y1="402" x2="80" y2="418"/><line x1="1200" y1="402" x2="1200" y2="418"/>
 </g>
-<text x="640" y="404" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#858D87">6 STAGES / ONE PIPELINE</text>
-<text x="64" y="478" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#B5E61D">STATUS: PIPELINE IN ACTIVE DEVELOPMENT</text>
-<text x="64" y="500" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#858D87">EVERY NODE TAGGED BUILDING. NOTHING HERE IS CLAIMED AS SHIPPED.</text>
+<text x="640" y="404" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#858D87">6 STAGES / ONE PIPELINE</text>
+<text x="64" y="478" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#B5E61D">STATUS: PIPELINE IN ACTIVE DEVELOPMENT</text>
+<text x="64" y="500" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#858D87">EVERY NODE TAGGED BUILDING. NOTHING HERE IS CLAIMED AS SHIPPED.</text>
 <rect x="880" y="448" width="336" height="56" fill="none" stroke="#23282D" stroke-width="1"/>
 <line x1="880" y1="476" x2="1216" y2="476" stroke="#23282D" stroke-width="1"/>
-<text x="896" y="468" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5" fill="#E9EBE6">PROMETHEUS STUDIO</text>
-<text x="1200" y="468" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#858D87">DEC 2026</text>
-<text x="896" y="494" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#858D87">prometheusstudio.tech</text>
+<text x="896" y="468" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#E9EBE6">PROMETHEUS STUDIO</text>
+<text x="1200" y="468" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#858D87">DEC 2026</text>
+<text x="896" y="494" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#858D87">prometheusstudio.tech</text>
 </svg>

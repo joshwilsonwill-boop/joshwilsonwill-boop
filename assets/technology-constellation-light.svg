@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Technology constellation for Joshua Wilson, five clusters around Prometheus Studio">
+<defs>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+<marker id="feed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5C665F"/></marker>
+</defs>
+<rect width="1280" height="480" fill="#F2F4EF"/>
+<line x1="0" y1="0" x2="0" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="20" y1="0" x2="20" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="40" y1="0" x2="40" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="60" y1="0" x2="60" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="80" y1="0" x2="80" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="100" y1="0" x2="100" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="120" y1="0" x2="120" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="140" y1="0" x2="140" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="160" y1="0" x2="160" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="180" y1="0" x2="180" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="200" y1="0" x2="200" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="220" y1="0" x2="220" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="240" y1="0" x2="240" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="260" y1="0" x2="260" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="280" y1="0" x2="280" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="300" y1="0" x2="300" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="320" y1="0" x2="320" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="340" y1="0" x2="340" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="360" y1="0" x2="360" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="380" y1="0" x2="380" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="400" y1="0" x2="400" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="420" y1="0" x2="420" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="440" y1="0" x2="440" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="460" y1="0" x2="460" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="480" y1="0" x2="480" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="500" y1="0" x2="500" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="520" y1="0" x2="520" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="540" y1="0" x2="540" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="560" y1="0" x2="560" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="580" y1="0" x2="580" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="600" y1="0" x2="600" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="620" y1="0" x2="620" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="640" y1="0" x2="640" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="660" y1="0" x2="660" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="680" y1="0" x2="680" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="700" y1="0" x2="700" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="720" y1="0" x2="720" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="740" y1="0" x2="740" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="760" y1="0" x2="760" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="780" y1="0" x2="780" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="800" y1="0" x2="800" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="820" y1="0" x2="820" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="840" y1="0" x2="840" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="860" y1="0" x2="860" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="880" y1="0" x2="880" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="900" y1="0" x2="900" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="920" y1="0" x2="920" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="940" y1="0" x2="940" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="960" y1="0" x2="960" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="980" y1="0" x2="980" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1000" y1="0" x2="1000" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="1020" y1="0" x2="1020" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1040" y1="0" x2="1040" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1060" y1="0" x2="1060" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1080" y1="0" x2="1080" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1100" y1="0" x2="1100" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="1120" y1="0" x2="1120" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1140" y1="0" x2="1140" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1160" y1="0" x2="1160" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1180" y1="0" x2="1180" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1200" y1="0" x2="1200" y2="480" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="1220" y1="0" x2="1220" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1240" y1="0" x2="1240" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1260" y1="0" x2="1260" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="1280" y1="0" x2="1280" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="0" x2="1280" y2="0" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="0" y1="20" x2="1280" y2="20" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="40" x2="1280" y2="40" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="60" x2="1280" y2="60" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="80" x2="1280" y2="80" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="100" x2="1280" y2="100" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="0" y1="120" x2="1280" y2="120" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="140" x2="1280" y2="140" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="160" x2="1280" y2="160" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="180" x2="1280" y2="180" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="200" x2="1280" y2="200" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="0" y1="220" x2="1280" y2="220" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="240" x2="1280" y2="240" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="260" x2="1280" y2="260" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="280" x2="1280" y2="280" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="300" x2="1280" y2="300" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="0" y1="320" x2="1280" y2="320" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="340" x2="1280" y2="340" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="360" x2="1280" y2="360" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="380" x2="1280" y2="380" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="400" x2="1280" y2="400" stroke="#101613" stroke-width="1" opacity="0.04"/>
+<line x1="0" y1="420" x2="1280" y2="420" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="440" x2="1280" y2="440" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="460" x2="1280" y2="460" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<line x1="0" y1="480" x2="1280" y2="480" stroke="#101613" stroke-width="1" opacity="0.02"/>
+<text x="64" y="44" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#5C665F">05 / TECHNOLOGY CONSTELLATION</text>
+<text x="1216" y="44" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#5C665F">14 TOKENS / 5 CLUSTERS</text>
+<g fill="none" stroke="#8A938A" stroke-width="1">
+<g><animateTransform attributeName="transform" type="rotate" from="0 640 250" to="360 640 250" dur="60s" repeatCount="indefinite"/>
+<ellipse cx="640" cy="250" rx="420" ry="180"/>
+<ellipse cx="640" cy="250" rx="300" ry="130"/>
+</g></g>
+<circle cx="300" cy="210" r="2" fill="#5C665F" opacity="0.7"/>
+<circle cx="980" cy="200" r="2" fill="#5C665F" opacity="0.7"/>
+<circle cx="420" cy="430" r="2" fill="#5C665F" opacity="0.7"/>
+<circle cx="880" cy="440" r="2" fill="#5C665F" opacity="0.7"/>
+<circle cx="640" cy="70" r="2" fill="#5C665F" opacity="0.7"/>
+<circle cx="170" cy="250" r="2" fill="#5C665F" opacity="0.7"/>
+<circle cx="1110" cy="250" r="2" fill="#5C665F" opacity="0.7"/>
+<line x1="330" y1="200" x2="566" y2="240" stroke="#5C665F" stroke-width="1" marker-end="url(#feed)"/>
+<line x1="950" y1="188" x2="714" y2="240" stroke="#5C665F" stroke-width="1" marker-end="url(#feed)"/>
+<line x1="330" y1="380" x2="566" y2="262" stroke="#5C665F" stroke-width="1" marker-end="url(#feed)"/>
+<line x1="1010" y1="306" x2="1010" y2="214" stroke="#5C665F" stroke-width="1" marker-end="url(#feed)"/>
+<line x1="640" y1="154" x2="640" y2="176" stroke="#5C665F" stroke-width="1" marker-end="url(#feed)"/>
+<circle cx="640" cy="250" r="70" fill="#F2F4EF" stroke="#4E7A00" stroke-width="1.5"/>
+<circle cx="640" cy="250" r="58" fill="none" stroke="#C9CFC6" stroke-width="1"/>
+<circle cx="640" cy="250" r="70" fill="none" stroke="#4E7A00" stroke-width="1" opacity="0.35"><animate attributeName="r" values="70;84;70" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.35;0.05;0.35" dur="4s" repeatCount="indefinite"/></circle>
+<text x="640" y="246" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#101613">PROMETHEUS</text>
+<text x="640" y="266" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#101613">STUDIO</text>
+<rect x="170" y="138" width="12" height="12" fill="#3A5E00"/>
+<text x="190" y="150" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2.5" fill="#101613">LANGUAGES</text>
+<text x="190" y="176" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#3A5E00">TypeScript</text>
+<text x="190" y="200" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">JavaScript</text>
+<text x="190" y="224" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#3A5E00">Python</text>
+<rect x="1084" y="138" width="12" height="12" fill="#3A5E00"/>
+<text x="1074" y="150" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2.5" fill="#101613">APPLICATION</text>
+<text x="1090" y="176" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#3A5E00">React</text>
+<text x="1090" y="200" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#3A5E00">Next.js</text>
+<rect x="170" y="318" width="12" height="12" fill="#3A5E00"/>
+<text x="190" y="330" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2.5" fill="#101613">BACKEND AND DATA</text>
+<text x="190" y="356" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">Supabase</text>
+<text x="190" y="380" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">PostgreSQL</text>
+<text x="190" y="404" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">Git</text>
+<text x="190" y="428" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">GitHub</text>
+<rect x="1084" y="318" width="12" height="12" fill="#3A5E00"/>
+<text x="1074" y="330" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2.5" fill="#101613">AI AND LLMS</text>
+<text x="1090" y="356" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">OpenAI</text>
+<text x="1090" y="380" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">Gemini</text>
+<text x="1090" y="404" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">Groq</text>
+<rect x="501" y="80" width="12" height="12" fill="#3A5E00"/>
+<text x="640" y="92" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="2.5" fill="#101613">CREATIVE ENGINEERING</text>
+<text x="640" y="118" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">Remotion</text>
+<text x="640" y="142" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#4E7A00">FFmpeg</text>
+<rect x="64" y="440" width="12" height="12" fill="#3A5E00"/>
+<text x="84" y="451" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#5C665F">DARK LIME = CORE DAILY TOOLS</text>
+<rect x="380" y="440" width="12" height="12" fill="none" stroke="#4E7A00" stroke-width="2"/>
+<text x="400" y="451" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#5C665F">GREEN = SUPPORTING TOOLS</text>
+<text x="1216" y="451" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#5C665F">LINE = FEEDS INTO</text>
+</svg>
