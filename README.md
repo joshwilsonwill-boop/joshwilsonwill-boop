@@ -91,7 +91,7 @@ The clusters feed each other. TypeScript, React, and Next.js carry the applicati
   <img src="assets/contribution-city-dark.svg" alt="Contribution City, an isometric skyline of Joshua Wilson's GitHub contributions across the full contribution window">
 </picture>
 
-300 contributions across the full contribution window, Nov 30, 2025 to Dec 3, 2026, 30 active days. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week. Active days means days with at least one contribution in the window.
+As of the Dec 3, 2026 snapshot: 300 contributions across the full contribution window, Nov 30, 2025 to Dec 3, 2026, 30 active days. Peak week Nov 22, 2026. The shape is honest: mostly quiet, with a sharp build season in late November. Tower height is weekly contribution intensity, GitHub levels 0 to 4 per day, summed per week. Active days means days with at least one contribution in the window.
 
 The snake below is the animated version of the same real data, winding through every day of the window.
 
