@@ -59,6 +59,10 @@ I am Joshua Wilson, a software developer and applied AI engineer, and a computer
 
 **[tiny-chess](https://github.com/joshwilsonwill-boop/tiny-chess)** - A chess engine in 4,096 bytes of Python, a complete experiment in doing more with less.
 
+**[cartographers-vault](https://github.com/joshwilsonwill-boop/cartographers-vault)** - The Cartographer's Vault, an original escape room game built for a make.fun bounty in December 2026.
+
+**[sunset-slipstream-gp](https://github.com/joshwilsonwill-boop/sunset-slipstream-gp)** - Sunset Slipstream GP, an original coastal kart racer with drift boosts, items and 8-kart races, built for a make.fun bounty in December 2026.
+
 More small experiments live on [my repositories page](https://github.com/joshwilsonwill-boop?tab=repositories).
 
 ---
