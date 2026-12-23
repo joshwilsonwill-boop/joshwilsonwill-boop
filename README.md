@@ -73,7 +73,7 @@ More small experiments live on [my repositories page](https://github.com/joshwil
   <img src="assets/technology-constellation.svg" alt="Technology constellation, five clusters around Prometheus Studio">
 </picture>
 
-The clusters feed each other. TypeScript, React, and Next.js carry the application, Python carries the tooling, Supabase and PostgreSQL carry the data, OpenAI, Gemini, and Groq carry the language models, and Remotion and FFmpeg carry the creative engineering. Lime marks the core daily tools.
+The clusters feed each other. TypeScript, React, and Next.js carry the application, Python carries the tooling, Supabase and PostgreSQL carry the data, OpenAI, Gemini, and Grok carry the language models, and Remotion and FFmpeg carry the creative engineering. Lime marks the core daily tools.
 
 ---
 
