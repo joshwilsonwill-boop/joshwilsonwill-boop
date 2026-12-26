@@ -115,7 +115,8 @@ The snake below is the animated version of the same real data, winding through e
 - LLM application engineering
 - Autonomous software workflows
 - AI-powered developer tools
-- Cybersecurity
+- Cybersecurity, TryHackMe Jr Penetration Tester path in progress
+- AWS Bedrock and SageMaker
 - Software architecture
 - Nigerian language accessibility, Igbo and Pidgin document access for visually impaired readers
 
