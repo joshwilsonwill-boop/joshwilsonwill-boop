@@ -129,4 +129,4 @@ The snake below is the animated version of the same real data, winding through e
   <img src="assets/signature.svg" alt="Signature strip for Joshua Wilson">
 </picture>
 
-[Website](https://joshbuilds.me) · [Prometheus Studio](https://prometheusstudio.tech) · [X](https://x.com/gadflyrebel) · [LinkedIn](https://www.linkedin.com/in/joshua-wilson-55850b452) · [Telegram](https://t.me/josh_will)
+[Website](https://joshbuilds.me) · [Prometheus Studio](https://prometheusstudio.tech) · [X](https://x.com/gadflyrebel) · [LinkedIn](https://www.linkedin.com/in/joshua-wilson-55850b452) · [Telegram](https://t.me/josh_will) · [Medium](https://medium.com/@joshwilsonwill) · [Substack](https://joshwilsonwill.substack.com)
