@@ -63,6 +63,8 @@ I am Joshua Wilson, a software developer and applied AI engineer, and a computer
 
 **[sunset-slipstream-gp](https://github.com/joshwilsonwill-boop/sunset-slipstream-gp)** - Sunset Slipstream GP, an original coastal kart racer with drift boosts, items and 8-kart races, built for a make.fun bounty in December 2026.
 
+**[emberfall-reach](https://github.com/joshwilsonwill-boop/emberfall-reach)** - Emberfall Reach, an original open world lantern delivery game built for a make.fun bounty in December 2026.
+
 More small experiments live on [my repositories page](https://github.com/joshwilsonwill-boop?tab=repositories).
 
 ---
