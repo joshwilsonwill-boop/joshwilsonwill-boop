@@ -69,6 +69,8 @@ More small experiments live on [my repositories page](https://github.com/joshwil
 
 Published books: Build the Check First and Read the Diff, both live in the Kindle Store since December 2026.
 
+Security writing on Medium, including Dec 27, 2026 stories on the authentik and OpenSign CVEs.
+
 ---
 
 <!-- EDIT: technology-constellation -->
