@@ -117,6 +117,7 @@ The snake below is the animated version of the same real data, winding through e
 - AI-powered developer tools
 - Cybersecurity, TryHackMe Jr Penetration Tester path in progress
 - AWS Bedrock and SageMaker
+- Field notes: [Kinesis, Firehose and MSK consumer ownership](notes/kinesis-firehose-msk-consumer-ownership.md)
 - Software architecture
 - Nigerian language accessibility, Igbo and Pidgin document access for visually impaired readers
 
