@@ -115,7 +115,7 @@ The snake below is the animated version of the same real data, winding through e
 - LLM application engineering
 - Autonomous software workflows
 - AI-powered developer tools
-- Cybersecurity, TryHackMe Jr Penetration Tester path in progress
+- Cybersecurity, TryHackMe Jr Penetration Tester path in progress, 87 rooms and 12 badges
 - AWS Bedrock and SageMaker, AWS Builder Center Poll Participant badge earned Dec 2026, 12 of 21 badges
 - Field notes: [Kinesis, Firehose and MSK consumer ownership](notes/kinesis-firehose-msk-consumer-ownership.md)
 - Software architecture
