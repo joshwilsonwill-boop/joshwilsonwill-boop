@@ -67,7 +67,7 @@ I am Joshua Wilson, a software developer and applied AI engineer, and a computer
 
 More small experiments live on [my repositories page](https://github.com/joshwilsonwill-boop?tab=repositories).
 
-Published books: Build the Check First and Read the Diff, both live in the Kindle Store since December 2026.
+Published book: Read the Diff, live in the Kindle Store since December 2026.
 
 Security writing on Medium, including Dec 27, 2026 stories on the authentik and OpenSign CVEs.
 
