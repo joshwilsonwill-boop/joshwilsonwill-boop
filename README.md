@@ -122,6 +122,7 @@ The snake below is the animated version of the same real data, winding through e
 - Field notes: [Kinesis, Firehose and MSK consumer ownership](notes/kinesis-firehose-msk-consumer-ownership.md), [Instagram carousel safe area](notes/instagram-carousel-safe-area.md)
 - Software architecture
 - Nigerian language accessibility, Igbo and Pidgin document access for visually impaired readers
+- University of Helsinki Elements of AI, Introduction to AI, started Dec 2026
 
 ---
 
