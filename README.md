@@ -119,7 +119,7 @@ The snake below is the animated version of the same real data, winding through e
 - AI-powered developer tools
 - Cybersecurity, TryHackMe Jr Penetration Tester path in progress, 87 rooms and 12 badges
 - AWS Bedrock and SageMaker, AWS Builder Center Poll Participant badge earned Dec 2026, 12 of 21 badges
-- Field notes: [Kinesis, Firehose and MSK consumer ownership](notes/kinesis-firehose-msk-consumer-ownership.md)
+- Field notes: [Kinesis, Firehose and MSK consumer ownership](notes/kinesis-firehose-msk-consumer-ownership.md), [Instagram carousel safe area](notes/instagram-carousel-safe-area.md)
 - Software architecture
 - Nigerian language accessibility, Igbo and Pidgin document access for visually impaired readers
 
