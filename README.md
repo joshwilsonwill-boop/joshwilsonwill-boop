@@ -65,6 +65,8 @@ I am Joshua Wilson, a software developer and applied AI engineer, and a computer
 
 **[emberfall-reach](https://github.com/joshwilsonwill-boop/emberfall-reach)** - Emberfall Reach, an original open world lantern delivery game built for a make.fun bounty in December 2026.
 
+**[button-and-broom-curling](https://github.com/joshwilsonwill-boop/button-and-broom-curling)** - Button and Broom, an original curling game with AI skip, sweeping physics and four ends, built for a make.fun bounty in December 2026.
+
 More small experiments live on [my repositories page](https://github.com/joshwilsonwill-boop?tab=repositories).
 
 Published book: Read the Diff, live in the Kindle Store since December 2026.
