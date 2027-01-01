@@ -71,7 +71,7 @@ More small experiments live on [my repositories page](https://github.com/joshwil
 
 Published book: Read the Diff, live in the Kindle Store since December 2026.
 
-Security writing on Medium, including Dec 27, 2026 stories on the authentik and OpenSign CVEs, and Dec 28 stories on Gemini cryptanalysis safeguards and the Orlando Health ARTEX incident.
+Security writing on Medium, including Dec 27, 2026 stories on the authentik and OpenSign CVEs, Dec 28 stories on Gemini cryptanalysis safeguards and the Orlando Health ARTEX incident, and Dec 30 stories on MiniCPM-o 5.5 and the UI-TARS MCP CVE.
 
 ---
 
