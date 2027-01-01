@@ -120,7 +120,7 @@ The snake below is the animated version of the same real data, winding through e
 - Autonomous software workflows
 - AI-powered developer tools
 - Cybersecurity, TryHackMe Jr Penetration Tester path in progress, 87 rooms and 12 badges
-- AWS Bedrock and SageMaker, AWS Builder Center Poll Participant badge earned Dec 2026, 13 of 21 badges
+- AWS Bedrock and SageMaker, AWS Builder Center Poll Participant badge earned Dec 2026, 13 of 21 badges. Writing: [Lambda has three invocation models. Only one of them tells you it failed.](https://builder.aws.com/content/3OCIMNTnr51YTNGDbEVBFwWNd0A/lambda-has-three-invocation-models-only-one-of-them-tells-you-it-failed)
 - Field notes: [Kinesis, Firehose and MSK consumer ownership](notes/kinesis-firehose-msk-consumer-ownership.md), [Instagram carousel safe area](notes/instagram-carousel-safe-area.md)
 - Software architecture
 - Nigerian language accessibility, Igbo and Pidgin document access for visually impaired readers
